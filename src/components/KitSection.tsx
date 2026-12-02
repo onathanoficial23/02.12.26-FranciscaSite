@@ -1,5 +1,6 @@
 import { Check, ArrowRight } from 'lucide-react';
 import { motion } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function KitSection() {
   const features = [
@@ -63,7 +64,7 @@ export default function KitSection() {
               </ul>
 
               <a 
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                href={CONSULTANT_LINKS.cadastro}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-4 sm:py-5 px-6 bg-green-500 hover:bg-green-600 text-white rounded-2xl font-black text-xs sm:text-sm tracking-widest uppercase transition-all shadow-xl shadow-green-500/20 flex items-center justify-center gap-3 group text-center"

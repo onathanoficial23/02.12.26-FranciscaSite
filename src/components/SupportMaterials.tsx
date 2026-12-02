@@ -1,6 +1,7 @@
 import { BookOpen, Image, Share2, Video, Download, CheckCircle } from 'lucide-react';
 import { motion } from 'motion/react';
 import supportImage from '../assets/images/regenerated_image_1778214692875.png';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function SupportMaterials() {
   const materials = [
@@ -30,7 +31,7 @@ export default function SupportMaterials() {
 
             {/* Image Component */}
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+              href={CONSULTANT_LINKS.cadastro}
               target="_blank"
               rel="noopener noreferrer"
               className="block mb-10 w-full max-w-md mx-auto rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative group focus:outline-none focus:ring-2 focus:ring-zyone-gold"
@@ -59,7 +60,7 @@ export default function SupportMaterials() {
             </div>
 
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+              href={CONSULTANT_LINKS.cadastro}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center px-8 sm:px-10 py-4 sm:py-5 bg-zyone-gold hover:bg-zyone-gold/80 text-zyone-dark rounded-2xl font-black text-base sm:text-lg transition-all shadow-xl shadow-zyone-gold/20 text-center uppercase"
@@ -85,7 +86,7 @@ export default function SupportMaterials() {
                 <p className="text-gray-400 text-sm mb-6">{item.desc}</p>
                 <div className="flex flex-col gap-3">
                   <a 
-                    href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                    href={CONSULTANT_LINKS.cadastro}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-zyone-gold text-xs font-black uppercase tracking-widest hover:gap-3 transition-all"
@@ -93,7 +94,7 @@ export default function SupportMaterials() {
                     Disponível no Escritório →
                   </a>
                   <a 
-                    href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                    href={CONSULTANT_LINKS.cadastro}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-white text-[10px] font-black uppercase tracking-tighter opacity-60 hover:opacity-100 transition-opacity"

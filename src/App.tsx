@@ -11,6 +11,7 @@ import Footer from './components/Footer';
 import { Smartphone, Layout, Users, Star, BarChart3, Globe } from 'lucide-react';
 import { motion } from 'motion/react';
 import appImage from './assets/images/regenerated_image_1778256702150.jpg';
+import { CONSULTANT_LINKS } from './config/links';
 
 export default function App() {
   return (
@@ -37,7 +38,7 @@ export default function App() {
         {/* Income Opportunity Banner */}
         <section className="py-16 sm:py-20 bg-zyone-red relative overflow-hidden group cursor-pointer transition-all hover:bg-zyone-red-dark">
           <a 
-            href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+            href={CONSULTANT_LINKS.cadastro} 
             target="_blank"
             rel="noopener noreferrer"
             className="absolute inset-0 z-20"
@@ -94,7 +95,7 @@ export default function App() {
 
                 <div className="flex flex-col sm:flex-row gap-4">
                   <a 
-                    href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                    href={CONSULTANT_LINKS.cadastro}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto px-6 py-4 bg-zyone-dark hover:bg-black text-white rounded-xl font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg text-center"
@@ -103,7 +104,7 @@ export default function App() {
                     <span>Acessar pelo Navegador do Celular</span>
                   </a>
                   <a 
-                    href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                    href={CONSULTANT_LINKS.cadastro}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto px-6 py-4 bg-zyone-red hover:bg-zyone-red-dark text-white rounded-xl font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-zyone-red/20 text-center"
@@ -123,7 +124,7 @@ export default function App() {
                   className="relative group"
                 >
                   <a 
-                    href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                    href={CONSULTANT_LINKS.cadastro}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block relative cursor-pointer"
@@ -171,7 +172,7 @@ export default function App() {
                       <p className="text-sm text-gray-500 uppercase font-bold tracking-wider mb-1">Passo Inicial</p>
                       <p className="mb-2">Acesse o link e faça seu cadastro agora mesmo:</p>
                       <a 
-                        href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+                        href={CONSULTANT_LINKS.cadastro} 
                         target="_blank" 
                         rel="noopener noreferrer" 
                         className="text-zyone-red underline break-all font-black text-sm hover:text-zyone-dark transition-colors"
@@ -193,7 +194,7 @@ export default function App() {
                 </div>
 
                 <a 
-                  href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                  href={CONSULTANT_LINKS.cadastro}
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center px-5 sm:px-8 py-4 sm:py-5 bg-zyone-red text-white rounded-2xl font-black text-base sm:text-lg shadow-xl hover:bg-zyone-dark hover:scale-105 transition-all duration-300 w-full lg:w-auto uppercase tracking-tighter text-center"

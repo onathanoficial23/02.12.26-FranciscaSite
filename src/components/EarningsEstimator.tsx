@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { ShoppingBag, TrendingUp, CheckCircle2 } from 'lucide-react';
 import salesImage from '../assets/images/regenerated_image_1778212985182.png';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function EarningsEstimator() {
   return (
@@ -28,7 +29,7 @@ export default function EarningsEstimator() {
             className="relative rounded-3xl overflow-hidden shadow-2xl aspect-video lg:aspect-square group"
           >
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+              href={CONSULTANT_LINKS.cadastro}
               target="_blank"
               rel="noopener noreferrer"
               className="block w-full h-full"
@@ -53,7 +54,7 @@ export default function EarningsEstimator() {
           >
             <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-xl border border-gray-100">
               <a 
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                href={CONSULTANT_LINKS.cadastro}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 mb-6 group cursor-pointer"
@@ -87,7 +88,7 @@ export default function EarningsEstimator() {
               </div>
 
               <a 
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                href={CONSULTANT_LINKS.cadastro}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-4 sm:py-5 px-6 bg-zyone-red text-white rounded-xl font-black text-base sm:text-lg tracking-widest uppercase hover:bg-zyone-red-dark transition-all transform hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-zyone-red/20 flex items-center justify-center gap-3 text-center"

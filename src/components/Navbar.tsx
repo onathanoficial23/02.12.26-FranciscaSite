@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, MessageCircle, LogIn, UserPlus } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -19,7 +20,7 @@ export default function Navbar() {
     { name: 'KITS ZYONE', href: '#kits' },
     { name: 'Produtos', href: '#produtos' },
     { name: 'Apresentação', href: '#apresentacao' },
-    { name: 'Cadastro', href: 'https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12' },
+    { name: 'Cadastro', href: CONSULTANT_LINKS.cadastro },
   ];
 
   return (
@@ -55,7 +56,7 @@ export default function Navbar() {
           {/* Action Buttons */}
           <div className="hidden lg:flex items-center space-x-3">
             <a 
-              href="https://wa.link/gnbrji" 
+              href={CONSULTANT_LINKS.whatsapp} 
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-bold flex items-center gap-2 transition-all shadow-sm"
@@ -64,7 +65,7 @@ export default function Navbar() {
               WHATSAPP
             </a>
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+              href={CONSULTANT_LINKS.cadastro} 
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 bg-zyone-red hover:bg-zyone-red-dark text-white rounded-lg text-xs font-bold flex items-center gap-2 transition-all shadow-sm"
@@ -73,7 +74,7 @@ export default function Navbar() {
               CADASTRE-SE
             </a>
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+              href={CONSULTANT_LINKS.cadastro} 
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 bg-zyone-dark hover:bg-black text-white rounded-lg text-xs font-bold flex items-center gap-2 transition-all shadow-sm"
@@ -86,7 +87,7 @@ export default function Navbar() {
           {/* Tablet Quick Action + Mobile menu button */}
           <div className="flex items-center gap-1.5 sm:gap-2 lg:hidden">
             <a 
-              href="https://wa.link/gnbrji" 
+              href={CONSULTANT_LINKS.whatsapp} 
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
@@ -96,7 +97,7 @@ export default function Navbar() {
               <span className="hidden sm:inline">WhatsApp</span>
             </a>
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+              href={CONSULTANT_LINKS.cadastro} 
               target="_blank"
               rel="noopener noreferrer"
               className="px-2.5 sm:px-3 py-1.5 bg-zyone-red text-white rounded-lg text-xs font-bold whitespace-nowrap"
@@ -138,7 +139,7 @@ export default function Navbar() {
               ))}
               <div className="pt-3 border-t border-gray-100 space-y-2">
                 <a 
-                  href="https://wa.link/gnbrji" 
+                  href={CONSULTANT_LINKS.whatsapp} 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   onClick={() => setIsMobileMenuOpen(false)}
@@ -148,7 +149,7 @@ export default function Navbar() {
                   FALAR NO WHATSAPP
                 </a>
                 <a 
-                  href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+                  href={CONSULTANT_LINKS.cadastro} 
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setIsMobileMenuOpen(false)}
@@ -158,7 +159,7 @@ export default function Navbar() {
                   CADASTRE-SE NA ZYONE
                 </a>
                 <a 
-                  href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+                  href={CONSULTANT_LINKS.cadastro} 
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setIsMobileMenuOpen(false)}

@@ -1,5 +1,6 @@
 import { QrCode, CreditCard, FileText, CheckCircle2, ChevronRight } from 'lucide-react';
 import { motion } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function PaymentTutorials() {
   const methods = [
@@ -147,7 +148,7 @@ export default function PaymentTutorials() {
 
               {/* Botão de Ação Direta */}
               <a
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                href={CONSULTANT_LINKS.cadastro}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`w-full py-3.5 px-4 rounded-xl font-bold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-2 border transition-colors ${method.colorClass.badge} hover:bg-zyone-dark hover:text-white hover:border-zyone-dark`}
@@ -174,7 +175,7 @@ export default function PaymentTutorials() {
             </div>
           </div>
           <a
-            href="https://wa.link/gnbrji"
+            href={CONSULTANT_LINKS.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold text-xs uppercase tracking-wider shrink-0 transition-colors shadow-md shadow-green-500/20"

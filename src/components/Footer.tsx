@@ -13,6 +13,7 @@ import {
   BookOpen,
   Download
 } from 'lucide-react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -35,7 +36,7 @@ export default function Footer() {
           {/* New Call to Action Button */}
           <div className="w-full max-w-sm">
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+              href={CONSULTANT_LINKS.cadastro}
               target="_blank"
               rel="noopener noreferrer"
               className="block w-full py-5 bg-zyone-red hover:bg-zyone-red-dark text-white rounded-2xl font-black text-lg tracking-widest uppercase transition-all shadow-2xl shadow-zyone-red/40 hover:scale-105"
@@ -138,7 +139,7 @@ export default function Footer() {
             {/* Botões de Ação do Curso */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a 
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                href={CONSULTANT_LINKS.cadastro}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-black text-sm uppercase tracking-wider transition-all shadow-lg shadow-blue-600/30 hover:scale-105"
@@ -147,7 +148,7 @@ export default function Footer() {
                 <ArrowRight size={16} />
               </a>
               <a 
-                href="https://wa.link/gnbrji"
+                href={CONSULTANT_LINKS.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 bg-white/10 hover:bg-white/15 text-white border border-white/20 rounded-xl font-bold text-sm uppercase tracking-wider transition-all"
@@ -229,7 +230,7 @@ export default function Footer() {
       {/* Floating CTA */}
       <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50">
         <a 
-          href="https://wa.link/gnbrji"
+          href={CONSULTANT_LINKS.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Fale conosco no WhatsApp"

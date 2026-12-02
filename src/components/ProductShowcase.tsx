@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 import imgMasculino from '../assets/images/regenerated_image_1778210964782.jpg';
 import imgFeminino from '../assets/images/regenerated_image_1778210965903.jpg';
@@ -60,7 +61,7 @@ export default function ProductShowcase() {
             </p>
           </div>
           <a 
-            href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+            href={CONSULTANT_LINKS.cadastro}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto px-8 py-3.5 border-2 border-zyone-dark text-zyone-dark font-black text-xs tracking-widest uppercase hover:bg-zyone-dark hover:text-white transition-all text-center rounded-xl"
@@ -73,7 +74,7 @@ export default function ProductShowcase() {
           {products.map((product, index) => (
             <a 
               key={product.category}
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+              href={CONSULTANT_LINKS.cadastro}
               target="_blank"
               rel="noopener noreferrer"
               className="block"

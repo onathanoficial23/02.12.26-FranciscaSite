@@ -1,5 +1,6 @@
 import { ShoppingCart, Sparkles, CheckCircle2, ArrowRight, PackageCheck, Zap } from 'lucide-react';
 import { motion } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function FirstOrderGuide() {
   const tips = [
@@ -125,7 +126,7 @@ export default function FirstOrderGuide() {
 
             <div className="space-y-3 pt-4 border-t border-white/10">
               <a
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+                href={CONSULTANT_LINKS.cadastro}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-4 px-6 bg-zyone-red hover:bg-zyone-red-dark text-white rounded-xl font-black text-sm tracking-wider uppercase transition-all shadow-xl shadow-zyone-red/30 flex items-center justify-center gap-2 group hover:scale-[1.02] active:scale-[0.98]"
@@ -135,7 +136,7 @@ export default function FirstOrderGuide() {
               </a>
 
               <a
-                href="https://wa.link/gnbrji"
+                href={CONSULTANT_LINKS.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3.5 px-6 bg-white/10 hover:bg-white/15 text-white rounded-xl font-bold text-xs tracking-wider uppercase transition-colors text-center block border border-white/10"

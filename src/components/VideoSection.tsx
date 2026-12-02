@@ -1,6 +1,7 @@
 import React from 'react';
 import { Play } from 'lucide-react';
 import { motion } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function VideoSection() {
   return (
@@ -68,7 +69,7 @@ export default function VideoSection() {
           </p>
 
           <a 
-            href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+            href={CONSULTANT_LINKS.cadastro}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center px-8 sm:px-12 py-4 sm:py-5 bg-zyone-red text-white font-black text-base sm:text-xl rounded-2xl shadow-[0_0_40px_-5px_rgba(196,39,45,0.5)] hover:bg-white hover:text-zyone-red transition-all duration-300 scale-100 hover:scale-105 active:scale-95 uppercase tracking-tighter text-center"

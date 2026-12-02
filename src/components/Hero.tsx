@@ -1,5 +1,6 @@
 import { TrendingUp, Star, Package, Zap, ChevronRight, MessageCircle } from 'lucide-react';
 import { motion } from 'motion/react';
+import { CONSULTANT_LINKS } from '../config/links';
 
 export default function Hero() {
   const benefits = [
@@ -64,7 +65,7 @@ export default function Hero() {
             
             <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-4">
               <a 
-                href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12" 
+                href={CONSULTANT_LINKS.cadastro} 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-4 bg-zyone-red hover:bg-zyone-red-dark text-white rounded-xl font-black text-base sm:text-lg shadow-xl shadow-zyone-red/20 transition-all hover:-translate-y-1 group uppercase tracking-tight text-center"
@@ -73,7 +74,7 @@ export default function Hero() {
                 <ChevronRight className="ml-2 group-hover:translate-x-1 transition-transform shrink-0" />
               </a>
               <a 
-                href="https://wa.link/gnbrji" 
+                href={CONSULTANT_LINKS.whatsapp} 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-4 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold text-base sm:text-lg shadow-xl shadow-green-500/20 transition-all hover:-translate-y-1 group uppercase tracking-tight text-center"
@@ -89,7 +90,7 @@ export default function Hero() {
             </div>
 
             <a 
-              href="https://escritorio.zyone.com.br/cadastro#?id=franrodrigues12"
+              href={CONSULTANT_LINKS.cadastro}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 sm:mt-12 bg-zyone-red p-6 rounded-2xl text-white relative overflow-hidden group block hover:bg-zyone-red-dark transition-all transform hover:-translate-y-1 shadow-lg hover:shadow-zyone-red/30"
